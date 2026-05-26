@@ -15,12 +15,12 @@ def build(out_path: str):
 
     Inputs (Phase 2.1 outputs in Drive):
 
-    - `창의탐구/Phase2.1/jhu_california_processed.csv`     — date, smoothed_cases, split
-    - `창의탐구/Phase2.1/trends_california_composite.csv`  — date, composite_index, split
-    - `창의탐구/Phase2.1/trends_california_normalized.csv` — date, 16 keyword columns, split
-    - `창의탐구/Phase2.1/compartmental_predictions.csv`    — OPTIONAL: date, sir, seird, seirs, sirws
+    - `creative-research/Phase2.1/jhu_california_processed.csv`     — date, smoothed_cases, split
+    - `creative-research/Phase2.1/trends_california_composite.csv`  — date, composite_index, split
+    - `creative-research/Phase2.1/trends_california_normalized.csv` — date, 16 keyword columns, split
+    - `creative-research/Phase2.1/compartmental_predictions.csv`    — OPTIONAL: date, sir, seird, seirs, sirws
 
-    Outputs to `창의탐구/Phase3.1/tensors/`:
+    Outputs to `creative-research/Phase3.1/tensors/`:
 
     - `ts_full.pt`       — full series (y, x_exog, t_days, x_kw, split_idx)
     - `train.pt` / `val.pt` / `test.pt`
@@ -38,8 +38,8 @@ def build(out_path: str):
     cells.append(code("""
 import pandas as pd
 
-PHASE21 = '/content/drive/MyDrive/창의탐구/Phase2.1'
-P3      = '/content/drive/MyDrive/창의탐구/Phase3.1'
+PHASE21 = '/content/drive/MyDrive/creative-research/Phase2.1'
+P3      = '/content/drive/MyDrive/creative-research/Phase3.1'
 os.makedirs(os.path.join(P3, 'tensors'), exist_ok=True)
 
 paths = {

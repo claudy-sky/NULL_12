@@ -60,7 +60,7 @@ import os, sys, random, datetime, json
 import numpy as np, torch
 from google.colab import drive
 drive.mount('/content/drive')
-DRIVE_ROOT = '/content/drive/MyDrive/창의탐구/Phase3.1'
+DRIVE_ROOT = '/content/drive/MyDrive/creative-research/Phase3.1'
 
 SEED_BASE = 42
 os.environ["PYTHONHASHSEED"] = str(SEED_BASE)
@@ -77,7 +77,7 @@ import os, sys, random, datetime, json
 import numpy as np, torch
 from google.colab import drive
 drive.mount('/content/drive')
-DRIVE_ROOT = '/content/drive/MyDrive/창의탐구/Phase3.1'
+DRIVE_ROOT = '/content/drive/MyDrive/creative-research/Phase3.1'
 
 SEED_BASE = 42                                 # nb02/nb03/nb05 loop SEEDS = [42, 137, 2025]
 os.environ["PYTHONHASHSEED"] = str(SEED_BASE)
