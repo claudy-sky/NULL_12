@@ -1,11 +1,102 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="ko">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>전학생, 봄 — A Branching Romance</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&family=Gowun+Dodum&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css" />
 </head>
 <body>
-    <div class="bg-red-900 p3 shadow rounded">1</div>
+  <div id="stage">
+
+    <!-- 떨어지는 벚꽃잎 (전역) -->
+    <div id="petals"></div>
+
+    <!-- ===================== 타이틀 ===================== -->
+    <section id="screen-title" class="screen">
+      <div class="title-veil"></div>
+      <div class="title-inner">
+        <h1 class="title-logo">전학생, 봄<span class="dot">.</span></h1>
+        <div class="title-sub">A Branching Romance</div>
+        <nav class="title-menu">
+          <button id="btn-new" class="menu-btn primary">새 이야기 시작</button>
+          <button id="btn-continue" class="menu-btn">이어하기</button>
+          <button id="btn-gallery" class="menu-btn">엔딩 도감</button>
+        </nav>
+      </div>
+      <div class="title-credit">벚꽃이 다 지기 전에, 너에게 닿기를.</div>
+    </section>
+
+    <!-- ===================== 이름 입력 ===================== -->
+    <section id="screen-name" class="screen">
+      <div class="title-veil"></div>
+      <div class="name-card">
+        <h2>이름을 알려줘</h2>
+        <p>이 봄의 주인공은 너야.</p>
+        <input id="name-input" type="text" maxlength="8" placeholder="이름 (비우면 '나')" />
+        <div class="name-actions">
+          <button id="btn-name-back" class="menu-btn">뒤로</button>
+          <button id="btn-name-ok" class="menu-btn primary">시작</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== 게임 ===================== -->
+    <section id="screen-game" class="screen">
+      <div id="bg-layer"></div>
+      <img id="sprite-layer" alt="" />
+
+      <div id="hud"></div>
+      <div class="corner-menu">
+        <button id="btn-to-title">☰ 메뉴</button>
+      </div>
+
+      <div id="choices"></div>
+
+      <div id="dialogue-box">
+        <div id="speaker" class="hidden"></div>
+        <div id="dialogue-text"></div>
+        <div id="advance-indicator">▼</div>
+      </div>
+    </section>
+
+    <!-- ===================== 엔딩 ===================== -->
+    <section id="screen-ending" class="screen">
+      <div id="ending-bg"></div>
+      <div class="ending-inner">
+        <div class="ending-card">
+          <h2 id="ending-title"></h2>
+          <p id="ending-body"></p>
+        </div>
+        <div id="ending-badges" class="badge-row"></div>
+        <div class="ending-actions">
+          <button id="btn-ending-gallery" class="menu-btn">엔딩 도감</button>
+          <button id="btn-ending-title" class="menu-btn primary">처음으로</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== 도감 ===================== -->
+    <section id="screen-gallery" class="screen">
+      <div class="gallery-inner">
+        <div class="gallery-head">
+          <h2>엔딩 도감</h2>
+          <div id="gallery-progress"></div>
+        </div>
+        <div id="gallery-list"></div>
+        <div class="gallery-back">
+          <button id="btn-gallery-back" class="menu-btn primary">처음으로</button>
+        </div>
+      </div>
+    </section>
+
+  </div>
+
+  <script src="js/sprites.js"></script>
+  <script src="js/story.js"></script>
+  <script src="js/game.js"></script>
 </body>
 </html>
